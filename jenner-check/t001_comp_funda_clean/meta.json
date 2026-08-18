@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_comp_funda_clean",
+  "source_file": "src/comp_funda_clean.sas",
+  "source_blob_sha": "7a71a2a9badf2fd68e02dde4d045f5ca100c6e8b",
+  "source_commit": "60111750908dc5fa4f1897f114ffc8cd75e7a73d",
+  "notes": "Macro body (lines 1-155) copied byte-identical from upstream. Upstream reads WRDS remote libraries comp.names/comp.funda/comp.secm/comp.funda_fncd and compsegd.seg_customer via a WRDS RSUBMIT session; those hold licensed data that cannot be redistributed, so autoexec.sas builds small mock tables with matching column shapes under local comp/compsegd libnames. Caller narrowed to yr_beg=2017/yr_end=2018 to match the mock data's date range (upstream default is 1980-2019), and the placeholder '[...]' export path was swapped for a relative one; added a PROC PRINT to surface the resulting panel in the listing."
+}
