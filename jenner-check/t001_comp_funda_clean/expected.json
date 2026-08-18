@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T05:30:00Z",
+  "_captured_run_id": "r_be87d352c91749419fb1a7e852517013",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Table comp_funda_clean created.",
+    "NOTE: PROC DATASETS library=WORK",
+    "NOTE: SAVE kept 1 dataset(s), deleted 12 others.",
+    "NOTE: Exported 8 rows to ./comp_funda_clean.csv.",
+    "NOTE: PROC PRINT completed: 8 observations printed, 17 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": ["The variable ME_SECM2 in the DROP, KEEP, or RENAME list has never been referenced."]}
+}
